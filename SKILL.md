@@ -1,8 +1,8 @@
 ---
 name: easier-to-read-submissions
-description: Make every code submission (commit, branch, PR) easier to read for the next person picking it up — human or AI. Forces per-surface changelog entries (one append-only file per page/component/server module/db table/integration/script, not one undifferentiated git log) and (when UI changed) a verified demo recording with both DOM checks and Gemini video analysis. Use any time you commit, push, open a PR, hand off a branch, or finish a task that touched user-facing code.
+description: Make every code submission (commit, branch, PR) easier to read for the next person picking it up — human or AI. Forces per-surface changelog entries (one append-only file per page/component/server module/db table/integration/script, not one undifferentiated git log) and (when UI changed) a verified demo recording with both DOM checks and Gemini video analysis. Use for PRs, branch handoffs, and evidence-led project stories in task boards, cloud artifacts, HTML or Notion.
 trigger: when user says "commit", "push", "PR", "open a pull request", "ship this", "I'm done with X", "wrap this up", "finalize the branch", "hand this off", "what changed", "changelog", "record a demo", "verify the demo", "before we hand off", "before jaynee pulls", "for the next agent", "make this easier to read", "for the reviewer", "for the next person"
-version: 1.0.0
+version: 1.1.0
 ---
 
 # Easier-to-read submissions
@@ -19,6 +19,14 @@ Both halves exist because **a code diff alone is illegible** to the next person 
 This protocol came out of the SitFlow → Jaynee handoff — see [`https://github.com/HomenShum/BetterPRHandoff`](https://github.com/HomenShum/BetterPRHandoff) for the public skill repo and the original use case.
 
 ---
+
+## Pick the handoff surface
+
+- **Shared board / case study:** Start with a sourced persona, real trigger and manual workflow, then show stakes, pipeline and verifiable proof. Keep the project story in the board and link to it from PRs.
+- **UI PR:** Inline matched screenshots of the running app in the PR body, with a caption, exact builds and a stable task/receipt link. Use a clip for movement or multi-step proof; mark missing or illustrative evidence honestly.
+- **Non-UI PR:** Use a contract, trace or benchmark rather than decorative screenshots.
+
+Read [visual handoff](references/visual-handoff.md) for board, PR, HTML/cloud-code and Notion specifics. Preserve existing recording and validation gates; this adds provenance and narration, not deployment approval.
 
 ## Phase 1 — Per-surface changelog lanes (always)
 

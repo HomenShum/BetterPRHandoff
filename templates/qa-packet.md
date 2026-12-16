@@ -4,6 +4,9 @@ A QA packet is the unit of dogfood. One feature → one packet → one resendabl
 
 This file is the **protocol**. Generation is implemented elsewhere (Parity Studio is the reference implementation; SitFlow's `scripts/record-jaynee-demo.mjs` is the lightweight variant). All implementations write packets that conform to [`qa-packet-schema.json`](qa-packet-schema.json).
 
+
+For board-to-PR storytelling, follow the [visual handoff standard](../references/visual-handoff.md). The task board carries persona, trigger and stakes; the PR carries the matched running-app captures and their receipts. Preserve packet scope and do not treat illustrative media as observation.
+
 ---
 
 ## Roles — who does what
